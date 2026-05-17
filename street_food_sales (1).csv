@@ -1,0 +1,301 @@
+Vendor_ID,City,Area,Food_Item,Price,Daily_Sales,Footfall,Weather,Day_Type,Rating
+V010,Lucknow,Karol Bagh,Momos,27,6607,63,Rainy,Weekend,3.1
+V007,Bangalore,Baner,Kebab Roll,28,5567,233,Sunny,Weekend,3.2
+V005,Mumbai,Hazratganj,Tea,97,8280,141,Sunny,Weekday,3.0
+V008,Bangalore,Andheri,Chaat,109,5762,119,Sunny,Weekend,4.6
+V001,Lucknow,Indiranagar,Tea,26,5828,71,Sunny,Weekend,4.4
+V001,Lucknow,Dadar,Tea,52,3456,149,Sunny,Weekday,3.9
+V008,Bangalore,Hazratganj,Vada Pav,86,5599,241,Rainy,Weekend,4.9
+V003,Mumbai,Andheri,Tea,98,4537,285,Rainy,Weekend,4.3
+V001,Mumbai,Indiranagar,Momos,52,7127,222,Sunny,Weekend,4.9
+V009,Delhi,Hazratganj,Kebab Roll,62,4227,258,Sunny,Weekday,4.9
+V006,Pune,Hazratganj,Momos,27,3724,92,Sunny,Weekday,4.3
+V002,Bangalore,MG Road,Chaat,64,4667,268,Sunny,Weekday,3.1
+V004,Delhi,Andheri,Vada Pav,94,5594,185,Rainy,Weekday,3.9
+V006,Bangalore,CP,Vada Pav,73,3919,70,Rainy,Weekend,4.7
+V003,Delhi,CP,Tea,66,4626,284,Rainy,Weekend,4.0
+V006,Bangalore,CP,Kebab Roll,107,6349,259,Sunny,Weekend,4.6
+V007,Lucknow,Dadar,Kebab Roll,104,4814,95,Rainy,Weekend,4.2
+V008,Bangalore,Hazratganj,Chaat,48,7249,245,Rainy,Weekend,4.6
+V008,Pune,MG Road,Vada Pav,84,7716,61,Rainy,Weekday,3.9
+V003,Lucknow,Indiranagar,Chaat,34,6529,68,Sunny,Weekday,4.2
+V002,Mumbai,Dadar,Samosa,118,8410,73,Rainy,Weekday,4.6
+V005,Mumbai,Baner,Vada Pav,28,6288,174,Rainy,Weekend,3.8
+V007,Mumbai,Dadar,Kebab Roll,110,7392,248,Sunny,Weekend,4.3
+V005,Mumbai,Indiranagar,Kebab Roll,97,5138,274,Sunny,Weekend,3.9
+V006,Mumbai,Karol Bagh,Momos,108,7154,279,Sunny,Weekend,4.7
+V007,Bangalore,Karol Bagh,Samosa,58,7105,182,Sunny,Weekend,3.7
+V004,Bangalore,Hazratganj,Vada Pav,35,5609,58,Sunny,Weekend,3.0
+V009,Bangalore,CP,Tea,116,3788,141,Sunny,Weekday,3.5
+V001,Delhi,Andheri,Samosa,102,8380,54,Sunny,Weekend,3.8
+V008,Lucknow,Andheri,Chaat,45,8120,125,Rainy,Weekend,4.7
+V009,Lucknow,Andheri,Tea,58,4337,290,Sunny,Weekday,4.2
+V001,Pune,Dadar,Tea,102,5427,239,Rainy,Weekday,4.6
+V009,Mumbai,Baner,Chaat,59,7459,216,Sunny,Weekend,3.7
+V009,Lucknow,Baner,Samosa,105,5465,63,Sunny,Weekend,5.0
+V002,Pune,Dadar,Chaat,62,7254,105,Sunny,Weekend,3.1
+V003,Pune,Dadar,Vada Pav,26,6575,82,Rainy,Weekday,3.1
+V006,Delhi,MG Road,Samosa,97,6881,86,Sunny,Weekend,3.3
+V002,Bangalore,Karol Bagh,Kebab Roll,52,4640,194,Sunny,Weekend,3.8
+V004,Mumbai,Dadar,Tea,45,5301,244,Sunny,Weekend,4.4
+V009,Pune,Indiranagar,Tea,82,8377,216,Sunny,Weekday,4.2
+V002,Bangalore,Karol Bagh,Vada Pav,95,3534,162,Rainy,Weekend,3.8
+V003,Delhi,Indiranagar,Kebab Roll,82,7210,278,Sunny,Weekend,3.4
+V005,Pune,Dadar,Samosa,57,4096,213,Sunny,Weekday,3.6
+V002,Mumbai,MG Road,Samosa,50,4764,125,Rainy,Weekend,3.1
+V007,Mumbai,Indiranagar,Samosa,31,3441,167,Sunny,Weekday,3.6
+V007,Pune,Andheri,Tea,102,6559,298,Sunny,Weekday,3.6
+V006,Lucknow,Baner,Chaat,39,7973,143,Sunny,Weekend,3.8
+V003,Lucknow,Dadar,Vada Pav,63,6629,184,Sunny,Weekend,3.7
+V003,Bangalore,Karol Bagh,Momos,36,4370,237,Sunny,Weekend,4.4
+V008,Mumbai,Baner,Momos,64,8010,135,Sunny,Weekday,4.3
+V002,Pune,Karol Bagh,Samosa,28,5306,145,Rainy,Weekend,4.3
+V003,Pune,Dadar,Tea,97,7744,91,Sunny,Weekend,4.6
+V002,Pune,MG Road,Samosa,108,5457,235,Sunny,Weekday,4.4
+V009,Pune,Hazratganj,Momos,42,7122,132,Sunny,Weekend,3.5
+V009,Lucknow,Karol Bagh,Vada Pav,24,8120,218,Rainy,Weekend,4.3
+V001,Mumbai,Andheri,Vada Pav,117,6618,84,Rainy,Weekend,3.2
+V004,Lucknow,Hazratganj,Samosa,40,8307,165,Sunny,Weekday,3.4
+V007,Delhi,Hazratganj,Tea,114,3295,131,Rainy,Weekend,4.8
+V002,Lucknow,Karol Bagh,Momos,82,6380,287,Sunny,Weekday,3.9
+V003,Bangalore,MG Road,Kebab Roll,102,7249,211,Rainy,Weekend,3.6
+V006,Pune,Hazratganj,Kebab Roll,80,3391,244,Sunny,Weekend,4.2
+V008,Bangalore,Hazratganj,Samosa,54,4050,163,Sunny,Weekend,3.2
+V001,Mumbai,Indiranagar,Vada Pav,87,6285,62,Sunny,Weekday,4.8
+V008,Pune,Karol Bagh,Samosa,61,3838,195,Rainy,Weekday,4.1
+V003,Delhi,Indiranagar,Kebab Roll,91,7200,223,Rainy,Weekday,3.9
+V004,Delhi,Hazratganj,Samosa,109,7343,96,Rainy,Weekend,3.6
+V005,Mumbai,CP,Vada Pav,62,3633,182,Rainy,Weekday,4.3
+V002,Pune,Andheri,Tea,73,3171,114,Sunny,Weekend,4.9
+V007,Mumbai,Dadar,Samosa,50,7989,140,Rainy,Weekday,3.1
+V005,Mumbai,Baner,Chaat,68,3413,236,Sunny,Weekend,3.5
+V001,Bangalore,Hazratganj,Momos,118,5998,124,Rainy,Weekday,3.5
+V010,Pune,CP,Momos,77,6622,287,Rainy,Weekday,3.1
+V008,Pune,Baner,Kebab Roll,109,5940,208,Sunny,Weekday,3.6
+V008,Bangalore,Hazratganj,Kebab Roll,92,5573,120,Rainy,Weekday,4.6
+V004,Delhi,Baner,Tea,70,5260,222,Sunny,Weekday,4.1
+V001,Delhi,Baner,Samosa,55,7136,269,Sunny,Weekend,3.1
+V007,Delhi,Andheri,Vada Pav,56,8164,294,Rainy,Weekday,3.1
+V006,Mumbai,Baner,Kebab Roll,84,7748,163,Rainy,Weekend,3.3
+V003,Delhi,Karol Bagh,Kebab Roll,36,6491,224,Sunny,Weekday,3.5
+V002,Delhi,Hazratganj,Kebab Roll,77,5776,99,Sunny,Weekend,3.7
+V005,Lucknow,Hazratganj,Tea,81,6079,58,Rainy,Weekend,4.0
+V005,Lucknow,CP,Kebab Roll,119,7339,163,Rainy,Weekend,4.2
+V008,Delhi,Baner,Momos,98,4958,235,Sunny,Weekday,4.7
+V001,Bangalore,Karol Bagh,Samosa,40,7940,110,Sunny,Weekend,4.7
+V007,Bangalore,Karol Bagh,Kebab Roll,64,7008,188,Sunny,Weekday,3.0
+V005,Delhi,Indiranagar,Momos,96,5250,56,Sunny,Weekend,3.6
+V008,Pune,Baner,Samosa,25,3598,112,Sunny,Weekend,4.4
+V009,Bangalore,Dadar,Momos,89,7426,79,Rainy,Weekday,4.0
+V007,Lucknow,Dadar,Kebab Roll,46,7243,272,Rainy,Weekday,4.9
+V003,Mumbai,Karol Bagh,Samosa,74,7150,66,Rainy,Weekday,4.3
+V002,Pune,MG Road,Chaat,78,4477,247,Sunny,Weekend,3.1
+V005,Bangalore,Andheri,Kebab Roll,27,4724,253,Sunny,Weekend,4.3
+V010,Delhi,Karol Bagh,Chaat,36,5351,52,Rainy,Weekday,4.9
+V001,Mumbai,Indiranagar,Momos,117,4941,107,Sunny,Weekday,3.8
+V001,Delhi,Andheri,Kebab Roll,93,4782,122,Rainy,Weekend,3.1
+V005,Mumbai,Andheri,Samosa,26,4403,178,Sunny,Weekend,3.5
+V007,Pune,Hazratganj,Vada Pav,42,7982,85,Rainy,Weekday,3.2
+V010,Pune,Karol Bagh,Momos,64,7748,211,Rainy,Weekend,4.8
+V004,Lucknow,Baner,Samosa,28,4275,85,Sunny,Weekday,3.8
+V001,Mumbai,Indiranagar,Samosa,45,3079,99,Sunny,Weekday,3.6
+V001,Pune,MG Road,Kebab Roll,45,6830,175,Rainy,Weekday,3.9
+V009,Mumbai,Andheri,Samosa,74,3662,73,Sunny,Weekend,3.6
+V010,Mumbai,Hazratganj,Chaat,94,5930,121,Rainy,Weekday,4.4
+V010,Lucknow,CP,Samosa,64,5804,177,Rainy,Weekday,4.7
+V003,Delhi,CP,Chaat,67,7476,96,Sunny,Weekend,4.8
+V006,Pune,Baner,Kebab Roll,22,6067,117,Rainy,Weekday,3.1
+V005,Lucknow,Indiranagar,Momos,50,5728,225,Rainy,Weekend,4.8
+V010,Bangalore,MG Road,Chaat,86,4638,152,Rainy,Weekday,3.1
+V009,Mumbai,MG Road,Kebab Roll,109,8125,173,Sunny,Weekend,4.9
+V007,Pune,MG Road,Tea,50,3408,228,Rainy,Weekday,4.5
+V006,Lucknow,Andheri,Momos,43,7790,110,Rainy,Weekend,4.5
+V008,Mumbai,Baner,Momos,42,4655,261,Sunny,Weekend,3.9
+V003,Pune,Dadar,Momos,63,4657,104,Rainy,Weekday,3.9
+V007,Mumbai,Dadar,Tea,119,6516,217,Sunny,Weekday,4.2
+V007,Lucknow,MG Road,Vada Pav,86,6957,59,Sunny,Weekday,3.4
+V008,Pune,CP,Chaat,103,6601,113,Sunny,Weekday,4.9
+V003,Mumbai,Karol Bagh,Vada Pav,59,5785,55,Sunny,Weekend,3.8
+V006,Lucknow,Hazratganj,Vada Pav,38,6535,296,Sunny,Weekday,4.0
+V006,Delhi,Karol Bagh,Kebab Roll,100,6274,73,Rainy,Weekend,4.6
+V002,Bangalore,Andheri,Vada Pav,104,6498,272,Sunny,Weekend,4.8
+V009,Bangalore,Hazratganj,Tea,103,7943,220,Sunny,Weekday,4.2
+V001,Bangalore,Baner,Chaat,89,3916,175,Rainy,Weekday,5.0
+V003,Mumbai,Indiranagar,Vada Pav,83,4469,278,Sunny,Weekend,4.0
+V006,Delhi,Dadar,Chaat,61,6030,60,Sunny,Weekday,4.3
+V009,Mumbai,Dadar,Chaat,115,3534,262,Rainy,Weekend,3.7
+V008,Delhi,Baner,Chaat,24,8493,219,Rainy,Weekend,4.8
+V001,Mumbai,MG Road,Kebab Roll,103,5186,176,Sunny,Weekend,4.5
+V007,Lucknow,Andheri,Samosa,39,8417,113,Rainy,Weekend,3.9
+V007,Delhi,Dadar,Chaat,31,4941,156,Sunny,Weekday,4.7
+V003,Delhi,Hazratganj,Samosa,84,6566,139,Sunny,Weekend,3.1
+V008,Delhi,CP,Samosa,68,6825,122,Rainy,Weekday,3.5
+V006,Lucknow,Andheri,Kebab Roll,67,6766,129,Rainy,Weekend,3.4
+V009,Pune,Karol Bagh,Tea,40,6864,131,Rainy,Weekday,3.2
+V003,Mumbai,CP,Vada Pav,63,8426,113,Rainy,Weekend,3.3
+V007,Delhi,Dadar,Tea,88,5043,162,Sunny,Weekday,4.0
+V010,Pune,CP,Momos,23,3708,232,Rainy,Weekend,4.1
+V006,Pune,Andheri,Chaat,43,6355,117,Sunny,Weekend,3.5
+V003,Lucknow,Baner,Momos,56,5314,242,Rainy,Weekend,3.2
+V008,Mumbai,MG Road,Samosa,40,5159,203,Rainy,Weekend,3.0
+V008,Lucknow,Baner,Samosa,116,6790,155,Rainy,Weekday,3.6
+V001,Pune,Dadar,Chaat,88,4952,227,Sunny,Weekday,4.1
+V008,Lucknow,Baner,Momos,108,3359,121,Sunny,Weekend,3.7
+V006,Delhi,Karol Bagh,Kebab Roll,30,7121,198,Rainy,Weekend,4.6
+V001,Pune,Hazratganj,Tea,36,6044,213,Sunny,Weekend,3.3
+V006,Pune,Indiranagar,Vada Pav,80,3341,193,Rainy,Weekend,4.6
+V001,Lucknow,Andheri,Vada Pav,97,3963,126,Rainy,Weekday,3.9
+V002,Delhi,Karol Bagh,Chaat,30,5703,114,Rainy,Weekend,4.1
+V003,Mumbai,Dadar,Vada Pav,35,6592,181,Sunny,Weekday,3.4
+V002,Bangalore,Karol Bagh,Momos,51,4981,188,Sunny,Weekend,3.9
+V002,Mumbai,Dadar,Tea,37,5546,285,Rainy,Weekend,3.1
+V005,Bangalore,CP,Tea,99,4492,74,Rainy,Weekday,4.3
+V007,Pune,Karol Bagh,Momos,31,7908,284,Sunny,Weekend,3.2
+V010,Bangalore,Dadar,Samosa,76,4437,104,Sunny,Weekend,3.0
+V001,Pune,CP,Kebab Roll,66,7571,247,Rainy,Weekday,3.2
+V003,Delhi,Baner,Samosa,98,4205,258,Sunny,Weekday,3.6
+V005,Mumbai,Dadar,Momos,69,5446,98,Rainy,Weekend,3.6
+V006,Pune,MG Road,Tea,89,8074,82,Sunny,Weekend,4.3
+V010,Pune,Indiranagar,Chaat,116,7193,265,Sunny,Weekend,4.1
+V010,Mumbai,Andheri,Tea,25,5221,149,Rainy,Weekday,3.1
+V007,Bangalore,Indiranagar,Tea,75,3978,223,Sunny,Weekday,4.0
+V006,Mumbai,MG Road,Tea,104,4947,217,Rainy,Weekday,3.6
+V002,Pune,Dadar,Chaat,106,4557,153,Rainy,Weekday,4.4
+V001,Delhi,CP,Vada Pav,38,4571,268,Sunny,Weekend,4.3
+V004,Pune,Andheri,Chaat,113,3780,211,Sunny,Weekday,3.7
+V007,Delhi,Karol Bagh,Vada Pav,88,4496,142,Sunny,Weekend,3.6
+V003,Pune,Dadar,Chaat,52,7703,283,Sunny,Weekend,4.7
+V007,Delhi,Karol Bagh,Tea,34,4053,132,Rainy,Weekend,4.9
+V004,Pune,Andheri,Tea,83,7774,172,Sunny,Weekend,3.6
+V008,Lucknow,Baner,Vada Pav,77,4375,145,Sunny,Weekend,4.9
+V001,Delhi,Hazratganj,Chaat,77,6359,78,Rainy,Weekend,4.8
+V003,Bangalore,MG Road,Samosa,32,6196,243,Sunny,Weekend,3.3
+V006,Mumbai,Baner,Kebab Roll,35,3289,110,Rainy,Weekend,3.3
+V005,Bangalore,Dadar,Chaat,92,4853,187,Sunny,Weekend,3.8
+V005,Delhi,CP,Chaat,30,6819,193,Rainy,Weekend,4.0
+V001,Bangalore,MG Road,Momos,109,5276,247,Rainy,Weekend,4.0
+V002,Lucknow,Andheri,Vada Pav,120,7546,262,Rainy,Weekday,3.7
+V004,Mumbai,Andheri,Tea,104,5893,264,Rainy,Weekday,3.8
+V006,Mumbai,Dadar,Vada Pav,61,7098,214,Sunny,Weekend,5.0
+V006,Delhi,Dadar,Kebab Roll,65,7686,163,Sunny,Weekend,3.3
+V008,Pune,Indiranagar,Vada Pav,106,5611,237,Sunny,Weekday,4.2
+V005,Mumbai,Dadar,Vada Pav,60,3710,243,Sunny,Weekend,4.3
+V002,Delhi,Andheri,Tea,59,6579,116,Rainy,Weekday,4.0
+V009,Bangalore,Hazratganj,Vada Pav,103,3158,180,Rainy,Weekday,3.3
+V001,Bangalore,Baner,Momos,31,6041,276,Rainy,Weekday,3.0
+V002,Lucknow,Karol Bagh,Chaat,67,4591,118,Sunny,Weekday,4.3
+V007,Pune,Indiranagar,Momos,69,5471,224,Sunny,Weekday,3.2
+V007,Lucknow,Indiranagar,Chaat,117,3134,142,Rainy,Weekend,5.0
+V008,Mumbai,Hazratganj,Tea,30,4333,260,Rainy,Weekday,3.1
+V009,Bangalore,Hazratganj,Momos,59,7592,192,Sunny,Weekday,3.4
+V006,Lucknow,Baner,Tea,28,7268,220,Rainy,Weekend,3.7
+V005,Delhi,MG Road,Tea,110,5088,279,Sunny,Weekend,4.6
+V008,Mumbai,Baner,Samosa,93,6539,259,Rainy,Weekday,3.6
+V003,Pune,MG Road,Momos,46,6794,200,Rainy,Weekend,3.8
+V006,Pune,Andheri,Kebab Roll,54,6354,87,Rainy,Weekend,4.2
+V008,Pune,Dadar,Momos,24,6993,284,Sunny,Weekday,3.8
+V010,Bangalore,CP,Kebab Roll,51,7634,272,Rainy,Weekend,3.8
+V002,Lucknow,Dadar,Momos,81,5012,271,Rainy,Weekday,4.3
+V008,Lucknow,Dadar,Kebab Roll,110,3155,193,Rainy,Weekday,4.5
+V009,Lucknow,Indiranagar,Momos,38,7114,85,Rainy,Weekend,4.8
+V006,Bangalore,Hazratganj,Samosa,108,3696,124,Rainy,Weekend,4.6
+V001,Lucknow,Dadar,Kebab Roll,55,6446,59,Sunny,Weekend,4.3
+V010,Delhi,Andheri,Vada Pav,37,5449,227,Rainy,Weekday,4.5
+V010,Pune,MG Road,Momos,57,7241,82,Rainy,Weekday,4.7
+V001,Delhi,MG Road,Chaat,37,8294,271,Sunny,Weekday,3.2
+V001,Lucknow,Baner,Vada Pav,54,6115,184,Sunny,Weekday,3.9
+V009,Mumbai,Hazratganj,Vada Pav,103,4179,144,Rainy,Weekend,4.8
+V001,Mumbai,Dadar,Vada Pav,55,5303,235,Rainy,Weekday,3.8
+V006,Pune,Andheri,Vada Pav,26,5538,80,Rainy,Weekend,3.3
+V001,Pune,Dadar,Kebab Roll,59,6470,131,Sunny,Weekend,4.5
+V007,Mumbai,MG Road,Vada Pav,106,6568,103,Rainy,Weekday,4.7
+V004,Mumbai,Baner,Samosa,64,4336,233,Rainy,Weekend,3.2
+V002,Delhi,Baner,Tea,100,7435,75,Sunny,Weekday,3.8
+V006,Bangalore,CP,Vada Pav,25,6927,199,Sunny,Weekend,4.7
+V007,Lucknow,Indiranagar,Samosa,48,4298,167,Sunny,Weekday,4.7
+V010,Pune,MG Road,Tea,88,4819,141,Rainy,Weekend,4.6
+V008,Lucknow,Baner,Chaat,68,4642,81,Rainy,Weekday,4.3
+V002,Delhi,Indiranagar,Tea,46,5510,156,Sunny,Weekday,4.8
+V008,Pune,Karol Bagh,Samosa,83,7939,130,Rainy,Weekend,4.7
+V008,Mumbai,MG Road,Samosa,65,4138,150,Rainy,Weekday,3.5
+V002,Bangalore,MG Road,Vada Pav,48,6078,194,Rainy,Weekday,4.6
+V008,Mumbai,Andheri,Vada Pav,98,4389,51,Sunny,Weekend,4.3
+V002,Lucknow,Indiranagar,Tea,95,5932,286,Sunny,Weekend,4.9
+V004,Pune,Indiranagar,Momos,50,6522,66,Sunny,Weekend,4.7
+V010,Delhi,Andheri,Chaat,89,8206,83,Rainy,Weekday,4.4
+V010,Lucknow,Andheri,Momos,60,8177,75,Rainy,Weekday,4.7
+V006,Bangalore,Dadar,Chaat,87,7223,123,Sunny,Weekend,3.2
+V009,Pune,CP,Momos,81,5425,287,Rainy,Weekend,3.7
+V005,Mumbai,CP,Samosa,37,7966,137,Rainy,Weekend,4.7
+V003,Mumbai,MG Road,Vada Pav,91,8438,270,Sunny,Weekday,3.9
+V006,Lucknow,Karol Bagh,Momos,55,5010,120,Sunny,Weekday,4.9
+V001,Lucknow,Karol Bagh,Vada Pav,27,7943,117,Rainy,Weekday,3.0
+V007,Mumbai,Karol Bagh,Kebab Roll,49,5540,167,Rainy,Weekday,3.0
+V002,Mumbai,Indiranagar,Vada Pav,44,3473,200,Sunny,Weekday,4.8
+V008,Pune,MG Road,Vada Pav,107,4645,215,Rainy,Weekday,4.5
+V004,Delhi,CP,Vada Pav,89,7817,231,Rainy,Weekend,4.7
+V007,Bangalore,Baner,Chaat,23,4993,115,Rainy,Weekday,3.8
+V006,Lucknow,MG Road,Samosa,65,4639,147,Sunny,Weekend,3.4
+V007,Bangalore,Hazratganj,Samosa,88,7367,122,Rainy,Weekday,4.7
+V005,Bangalore,MG Road,Vada Pav,110,5767,169,Sunny,Weekday,3.5
+V006,Bangalore,Indiranagar,Chaat,118,4329,134,Sunny,Weekday,3.2
+V008,Pune,Hazratganj,Tea,43,7210,221,Rainy,Weekday,4.2
+V009,Delhi,Baner,Chaat,56,5521,255,Sunny,Weekday,3.9
+V009,Lucknow,Hazratganj,Tea,34,6192,185,Rainy,Weekend,3.8
+V001,Mumbai,Hazratganj,Momos,106,5548,253,Sunny,Weekday,3.7
+V003,Mumbai,MG Road,Kebab Roll,90,7565,168,Sunny,Weekday,4.0
+V005,Bangalore,Indiranagar,Momos,61,5199,118,Rainy,Weekday,4.4
+V001,Delhi,Baner,Vada Pav,56,3161,204,Rainy,Weekday,4.9
+V003,Bangalore,Karol Bagh,Chaat,84,4606,68,Sunny,Weekend,4.8
+V008,Delhi,Dadar,Momos,106,3334,290,Sunny,Weekday,4.8
+V002,Lucknow,MG Road,Kebab Roll,76,6341,150,Rainy,Weekday,4.4
+V009,Pune,Hazratganj,Vada Pav,120,4624,184,Rainy,Weekday,3.3
+V005,Mumbai,Baner,Vada Pav,40,8457,74,Rainy,Weekend,4.7
+V003,Mumbai,Andheri,Vada Pav,79,7903,170,Rainy,Weekday,3.7
+V007,Bangalore,Hazratganj,Vada Pav,54,8470,173,Sunny,Weekend,4.9
+V001,Bangalore,MG Road,Samosa,108,7184,214,Sunny,Weekend,3.7
+V007,Mumbai,Dadar,Kebab Roll,86,3417,192,Rainy,Weekend,4.8
+V004,Pune,Indiranagar,Vada Pav,73,7728,172,Rainy,Weekend,3.4
+V002,Bangalore,Indiranagar,Kebab Roll,71,5760,209,Sunny,Weekend,3.3
+V002,Pune,Baner,Chaat,25,4809,196,Rainy,Weekday,4.1
+V002,Pune,Indiranagar,Kebab Roll,104,7981,250,Rainy,Weekday,4.6
+V008,Lucknow,Indiranagar,Chaat,63,4306,81,Rainy,Weekday,3.8
+V010,Mumbai,Karol Bagh,Samosa,104,3724,281,Rainy,Weekend,4.8
+V001,Bangalore,Dadar,Momos,65,4172,73,Sunny,Weekday,4.8
+V003,Pune,Hazratganj,Chaat,63,7244,50,Rainy,Weekday,3.7
+V005,Mumbai,Indiranagar,Vada Pav,45,3583,257,Rainy,Weekday,4.3
+V008,Delhi,Dadar,Kebab Roll,44,4984,298,Rainy,Weekday,3.7
+V002,Pune,Indiranagar,Momos,58,3843,229,Sunny,Weekend,4.6
+V004,Lucknow,CP,Vada Pav,77,5465,127,Rainy,Weekend,4.7
+V006,Pune,CP,Kebab Roll,106,5911,244,Sunny,Weekday,3.7
+V010,Pune,Karol Bagh,Kebab Roll,87,6854,147,Sunny,Weekday,4.3
+V003,Delhi,Andheri,Vada Pav,107,7871,236,Sunny,Weekend,3.3
+V008,Delhi,MG Road,Vada Pav,58,3536,197,Sunny,Weekday,3.7
+V001,Delhi,Baner,Kebab Roll,102,6674,73,Sunny,Weekend,4.0
+V010,Delhi,MG Road,Kebab Roll,105,6564,124,Rainy,Weekday,4.7
+V006,Lucknow,Baner,Samosa,56,6755,105,Sunny,Weekend,4.2
+V003,Pune,Hazratganj,Kebab Roll,86,4048,176,Rainy,Weekday,3.9
+V005,Delhi,CP,Samosa,33,6511,248,Sunny,Weekday,3.4
+V008,Delhi,Indiranagar,Samosa,71,5534,73,Sunny,Weekday,4.0
+V007,Pune,Andheri,Samosa,44,4931,145,Sunny,Weekend,3.4
+V003,Lucknow,MG Road,Vada Pav,56,7283,136,Sunny,Weekday,4.5
+V009,Mumbai,Andheri,Vada Pav,73,4023,277,Sunny,Weekday,4.6
+V001,Delhi,MG Road,Tea,62,3696,290,Rainy,Weekend,5.0
+V007,Mumbai,Dadar,Kebab Roll,107,5114,196,Rainy,Weekend,4.8
+V008,Bangalore,Karol Bagh,Samosa,81,4627,104,Rainy,Weekend,4.7
+V007,Delhi,Karol Bagh,Tea,37,3724,266,Rainy,Weekday,4.8
+V009,Pune,Dadar,Kebab Roll,79,5232,204,Rainy,Weekday,4.2
+V002,Delhi,Dadar,Momos,96,6361,300,Rainy,Weekend,5.0
+V002,Bangalore,Andheri,Chaat,69,7286,181,Sunny,Weekend,3.5
+V002,Delhi,Hazratganj,Samosa,45,8083,203,Sunny,Weekday,3.0
+V007,Delhi,Dadar,Chaat,43,8489,163,Rainy,Weekend,4.0
+V007,Pune,Baner,Momos,113,5009,238,Sunny,Weekday,3.7
+V001,Delhi,Baner,Kebab Roll,22,5202,193,Sunny,Weekend,3.6
+V001,Pune,Hazratganj,Vada Pav,107,6113,246,Rainy,Weekend,4.1
+V004,Mumbai,Indiranagar,Momos,50,3922,283,Sunny,Weekend,3.1
+V007,Pune,Indiranagar,Momos,102,4285,156,Sunny,Weekday,3.5
+V002,Lucknow,MG Road,Vada Pav,41,4325,178,Rainy,Weekend,4.6
+V003,Mumbai,Dadar,Tea,28,7448,127,Sunny,Weekday,4.5
+V001,Bangalore,Indiranagar,Vada Pav,104,5692,233,Rainy,Weekend,3.7
+V004,Mumbai,Karol Bagh,Momos,115,7761,222,Sunny,Weekday,3.6
+V005,Bangalore,Indiranagar,Chaat,110,6830,181,Sunny,Weekday,4.5
